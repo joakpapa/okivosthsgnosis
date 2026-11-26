@@ -1,6 +1,7 @@
 {
   "cleanUrls": false,
   "redirects": [
+    { "source": "/booking.html", "destination": "/contact.html", "permanent": true },
     { "source": "/blog.html", "destination": "/news.html", "permanent": true },
     { "source": "/blog-post.html", "destination": "/news.html", "permanent": true },
     { "source": "/admin", "destination": "/", "permanent": true },
