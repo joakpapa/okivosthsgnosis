@@ -3,23 +3,50 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Κλείσε Ραντεβού Βιντεοκλήσης — Ο Κύβος της Γνώσης</title>
-<meta name="description" content="Κλείστε δωρεάν ραντεβού γνωριμίας μέσω βιντεοκλήσης με την υπεύθυνη του ΚΔΑΠ «Ο Κύβος της Γνώσης», χωρίς μετακίνηση.">
+<title>Κλείσε Ραντεβού — Ο Κύβος της Γνώσης</title>
+<meta name="description" content="Κλείστε δωρεάν ραντεβού γνωριμίας μέσω βιντεοκλήσης με την υπεύθυνη Μουρατίδου Μαρία στον Κύβο της Γνώσης, με προστασία CAPTCHA.">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="booking">
-<div data-include="partials/header.html"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" title="Ο Κύβος της Γνώσης — Αρχική">
+      <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="56" height="56">
+      <div class="brand-text">
+        <span class="brand-name">Ο Κύβος της Γνώσης</span>
+        <span class="brand-tagline">ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+      </div>
+    </a>
+    <nav aria-label="Κύρια πλοήγηση">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li><a href="booking.html" class="nav-btn-highlight" aria-current="page">Ραντεβού</a></li>
+      </ul>
+    </nav>
+    <div class="nav-mobile-toggle">
+      <button class="menu-toggle" id="menuToggle" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
 <main>
   <section class="page-hero">
     <div class="container">
       <span class="breadcrumb"><a href="index.html">Αρχική</a> / Ραντεβού</span>
-      <h1>Κλείστε ραντεβού βιντεοκλήσης με την υπεύθυνη</h1>
-      <p>Επιλέξτε ημέρα και ώρα — θα λάβετε αμέσως ένα δωρεάν, προσωπικό link βιντεοκλήσης, χωρίς εγκατάσταση εφαρμογής.</p>
+      <h1>Κλείστε δωρεάν ραντεβού γνωριμίας</h1>
+      <p>Επιλέξτε ημέρα και ώρα για σύντομη βιντεοκλήση με την υπεύθυνη <strong>Μαρία Μουρατίδου</strong> — χωρίς εγκατάσταση εφαρμογής και χωρίς μετακίνηση.</p>
     </div>
   </section>
 
@@ -28,50 +55,120 @@
       <div class="reveal">
         <h3 class="mt-0">1. Διαλέξτε ημέρα</h3>
         <div class="day-tabs" id="dayTabs"></div>
-        <h3>2. Διαλέξτε ώρα</h3>
+        <h3>2. Διαλέξτε διαθέσιμη ώρα</h3>
         <div class="slot-grid" id="slotGrid"></div>
-        <div class="booking-summary" id="bookingSummary">Επιλέξτε ημέρα και ώρα για να δείτε το ραντεβού σας εδώ.</div>
+        <div class="booking-summary" id="bookingSummary">Επιλέξτε ημέρα και ώρα για να δείτε εδώ το ραντεβού σας.</div>
         <div class="video-note">
-          <span style="font-size:1.4rem;">🎥</span>
-          <span>Η βιντεοκλήση γίνεται μέσω <b>Jitsi Meet</b> — μια δωρεάν υπηρεσία βιντεοκλήσεων που ανοίγει κατευθείαν στον browser, χωρίς λογαριασμό ή εφαρμογή.</span>
+          <span style="font-size:1.4rem;" aria-hidden="true">🎥</span>
+          <span>Η βιντεοκλήση γίνεται μέσω <strong>Jitsi Meet</strong> — 100% δωρεάν υπηρεσία που ανοίγει κατευθείαν στον browser από κινητό ή υπολογιστή, χωρίς λογαριασμό.</span>
         </div>
       </div>
 
-      <form id="bookingForm" class="card">
+      <form id="bookingForm" class="card reveal">
         <h3 class="mt-0">3. Στοιχεία επικοινωνίας</h3>
         <div class="form-grid">
-          <div>
-            <label for="parent_name">Ονοματεπώνυμο γονέα</label>
-            <input type="text" id="parent_name" name="parent_name" required>
+          <div class="form-row-2">
+            <div>
+              <label for="parent_name">Ονοματεπώνυμο γονέα *</label>
+              <input type="text" id="parent_name" name="parent_name" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="child_name">Όνομα &amp; ηλικία παιδιού *</label>
+              <input type="text" id="child_name" name="child_name" placeholder="π.χ. Ελένη, 4 ετών" required>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div>
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div>
+              <label for="phone">Τηλέφωνο *</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+            </div>
           </div>
           <div>
-            <label for="child_name">Όνομα παιδιού</label>
-            <input type="text" id="child_name" name="child_name" required>
+            <label for="notes">Σχόλια / Ενδιαφέρον για ΕΣΠΑ (προαιρετικά)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="π.χ. Ενδιαφέρομαι για βρεφονηπιακό σταθμό ή ΚΔΑΠ με voucher ΕΣΠΑ"></textarea>
           </div>
-          <div>
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
+
+          <!-- Anti-spam honeypot -->
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- Οπτικό CAPTCHA προστασίας -->
+          <div class="captcha-box" data-captcha-widget>
+            <div class="captcha-head">
+              <span class="captcha-title">🛡️ Επιβεβαίωση ασφαλείας (CAPTCHA) *</span>
+              <span class="captcha-badge">Anti-Spam</span>
+            </div>
+            <div class="captcha-row">
+              <canvas class="captcha-canvas" width="156" height="48" role="img" aria-label="Πράξη επιβεβαίωσης CAPTCHA"></canvas>
+              <button type="button" class="captcha-refresh" title="Ανανέωση κωδικού CAPTCHA" aria-label="Ανανέωση πράξης CAPTCHA">↻</button>
+              <input type="text" inputmode="numeric" pattern="[0-9]*" class="captcha-input" id="b_captcha" name="captcha_answer" placeholder="Απάντηση" autocomplete="off" required>
+            </div>
+            <p class="captcha-hint">Λύστε την απλή πράξη για να δημιουργηθεί το link της βιντεοκλήσης σας.</p>
           </div>
-          <div>
-            <label for="phone">Τηλέφωνο</label>
-            <input type="tel" id="phone" name="phone" required>
-          </div>
-          <div>
-            <label for="notes">Σχόλια (προαιρετικά)</label>
-            <textarea id="notes" name="notes" rows="3"></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary" style="justify-content:center;">Κλείσε το ραντεβού</button>
-          <p class="form-note">Θα λάβετε το link βιντεοκλήσης αμέσως εδώ, και η υπεύθυνη θα λάβει ειδοποίηση με τα στοιχεία σας.</p>
-          <div id="bookingStatus" class="form-status" role="status"></div>
+
+          <button type="submit" class="btn btn-primary">Δημιουργία ραντεβού</button>
+          <p class="form-note">Θα δημιουργηθεί αμέσως το προσωπικό σας link βιντεοκλήσης και θα μπορείτε να στείλετε την επιβεβαίωση στην υπεύθυνη με ένα κλικ.</p>
+          <div id="bookingStatus" class="form-status" role="status" aria-live="polite"></div>
         </div>
       </form>
     </div>
   </section>
 </main>
 
-<div data-include="partials/footer.html"></div>
-<script src="js/include.js"></script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="brand" style="margin-bottom:14px;">
+        <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="46" height="46" style="width:46px; height:46px;">
+        <span class="brand-name" style="color:var(--white); font-size:1.15rem;">Ο Κύβος της Γνώσης</span>
+      </a>
+      <p>ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας — ένας ζεστός, ασφαλής χώρος για τα μικρά σας, από τα πρώτα βρεφικά χρόνια έως τα σχολικά.</p>
+    </div>
+    <div>
+      <h4>Πλοήγηση</h4>
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="booking.html">Κλείσε Ραντεβού</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Ωράριο</h4>
+      <ul>
+        <li>Δευτέρα – Παρασκευή: 13:00–20:00</li>
+        <li>Σάββατο: 9:00–13:00</li>
+        <li>Καλοκαίρι &amp; διακοπές: πρωινά τμήματα</li>
+        <li>Υπεύθυνη: Μουρατίδου Μαρία</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Επικοινωνία</h4>
+      <ul>
+        <li>📞 <a href="tel:+306981902582">698 190 2582</a></li>
+        <li>✉️ <a href="mailto:kivostisgnosis@gmail.com">kivostisgnosis@gmail.com</a></li>
+        <li>📍 Ερμού 107, Κοπανός, Ημαθία 59035</li>
+        <li>📸 <a href="https://www.instagram.com/o.kivos.tis.gnosis/" target="_blank" rel="noopener">Instagram: @o.kivos.tis.gnosis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+    <span class="footer-credit">
+      Designed &amp; developed by <a href="https://www.linkedin.com/in/ioakpapa" target="_blank" rel="noopener"><strong>Ioakeim Papadopoulos</strong></a>
+      <span class="footer-credit-detail">💻 Full-Stack Digital Marketer · MSc Digital Marketing <small>(DUTH)</small> · BSc Business Administration <small>(IHU)</small></span>
+    </span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/306981902582?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82!%20%CE%98%CE%B1%20%CE%AE%CE%B8%CE%B5%CE%BB%CE%B1%20%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%BF%CE%BD%20%CE%9A%CF%8D%CE%B2%CE%BF%20%CF%84%CE%B7%CF%82%20%CE%93%CE%BD%CF%8E%CF%83%CE%B7%CF%82." target="_blank" rel="noopener" aria-label="Επικοινωνία μέσω WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Επιστροφή στην κορυφή">↑</button>
+
 <script src="js/main.js"></script>
-<script src="js/booking.js"></script>
 </body>
 </html>

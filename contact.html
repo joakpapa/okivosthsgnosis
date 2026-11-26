@@ -4,63 +4,174 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Επικοινωνία — Ο Κύβος της Γνώσης</title>
-<meta name="description" content="Επικοινωνήστε με το ΚΔΑΠ «Ο Κύβος της Γνώσης» στον Κοπανό Ημαθίας — τηλέφωνο, email και φόρμα επικοινωνίας.">
+<meta name="description" content="Επικοινωνήστε με τον Κύβο της Γνώσης στον Κοπανό Ημαθίας — Ερμού 107, τηλέφωνο 698 190 2582, email, χάρτης και ασφαλής φόρμα επικοινωνίας με CAPTCHA.">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="contact">
-<div data-include="partials/header.html"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" title="Ο Κύβος της Γνώσης — Αρχική">
+      <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="56" height="56">
+      <div class="brand-text">
+        <span class="brand-name">Ο Κύβος της Γνώσης</span>
+        <span class="brand-tagline">ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+      </div>
+    </a>
+    <nav aria-label="Κύρια πλοήγηση">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="contact.html" aria-current="page">Επικοινωνία</a></li>
+        <li><a href="booking.html" class="nav-btn-highlight">Ραντεβού</a></li>
+      </ul>
+    </nav>
+    <div class="nav-mobile-toggle">
+      <button class="menu-toggle" id="menuToggle" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
 <main>
   <section class="page-hero">
     <div class="container">
       <span class="breadcrumb"><a href="index.html">Αρχική</a> / Επικοινωνία</span>
       <h1>Μιλήστε μαζί μας</h1>
-      <p>Για γενικές ερωτήσεις χρησιμοποιήστε τη φόρμα. Για ραντεβού βιντεοκλήσης, <a href="booking.html" style="color:var(--forest); text-decoration:underline;">κλείστε το εδώ</a>.</p>
+      <p>Είμαστε εδώ για κάθε απορία σχετικά με εγγραφές, τμήματα και voucher ΕΣΠΑ. Για ραντεβού γνωριμίας, <a href="booking.html" style="color:var(--sky-dark); text-decoration:underline; font-weight:700;">κλείστε το εδώ</a>.</p>
     </div>
   </section>
 
   <section>
-    <div class="container grid-2-split">
-      <div class="reveal">
-        <div class="card" style="margin-bottom:20px;">
+    <div class="container grid-2-split" style="align-items:start;">
+      <div class="reveal" style="display:grid; gap:20px;">
+        <div class="card">
           <h3 class="mt-0">Στοιχεία επικοινωνίας</h3>
-          <p>📞 <a href="tel:+306981902582">698 190 2582</a></p>
+          <p>👩‍🎓 <strong>Υπεύθυνη:</strong> Μουρατίδου Μαρία</p>
+          <p>📞 <a href="tel:+306981902582"><strong>698 190 2582</strong></a></p>
           <p>✉️ <a href="mailto:kivostisgnosis@gmail.com">kivostisgnosis@gmail.com</a></p>
           <p>📍 Ερμού 107, Κοπανός, Ημαθία 59035</p>
-          <p>🕓 Δευτέρα–Παρασκευή 13:00–20:00, Σάββατο 9:00–13:00</p>
+          <p>🕓 Δευτέρα–Παρασκευή 13:00–20:00 · Σάββατο 9:00–13:00</p>
+          <p class="mb-0">📸 <a href="https://www.instagram.com/o.kivos.tis.gnosis/" target="_blank" rel="noopener" style="color:var(--sky-dark); font-weight:700;">@o.kivos.tis.gnosis</a></p>
         </div>
-        <a class="btn btn-outline" href="https://wa.me/306981902582" target="_blank" rel="noopener">Γράψτε μας στο WhatsApp</a>
+
+        <iframe
+          class="map-frame"
+          title="Χάρτης τοποθεσίας — Ερμού 107, Κοπανός Ημαθίας"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Ερμού+107,+Κοπανός+59035,+Ημαθία&amp;output=embed">
+        </iframe>
+
+        <a class="btn btn-outline" href="https://wa.me/306981902582?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82!%20%CE%98%CE%B1%20%CE%AE%CE%B8%CE%B5%CE%BB%CE%B1%20%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B5%CF%82." target="_blank" rel="noopener">💬 Γράψτε μας απευθείας στο WhatsApp</a>
       </div>
 
       <form id="contactForm" class="card reveal">
         <h3 class="mt-0">Φόρμα επικοινωνίας</h3>
         <div class="form-grid">
-          <div>
-            <label for="c_name">Ονοματεπώνυμο</label>
-            <input type="text" id="c_name" name="name" required>
+          <div class="form-row-2">
+            <div>
+              <label for="c_name">Ονοματεπώνυμο *</label>
+              <input type="text" id="c_name" name="name" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="c_phone">Τηλέφωνο (προαιρετικά)</label>
+              <input type="tel" id="c_phone" name="phone" autocomplete="tel" placeholder="π.χ. 698 ...">
+            </div>
           </div>
           <div>
-            <label for="c_email">Email</label>
-            <input type="email" id="c_email" name="email" required>
+            <label for="c_email">Email *</label>
+            <input type="email" id="c_email" name="email" autocomplete="email" required>
           </div>
           <div>
-            <label for="c_message">Μήνυμα</label>
-            <textarea id="c_message" name="message" rows="5" required></textarea>
+            <label for="c_message">Μήνυμα *</label>
+            <textarea id="c_message" name="message" rows="5" placeholder="Πείτε μας την ηλικία του παιδιού και ό,τι θα θέλατε να μάθετε..." required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="justify-content:center;">Αποστολή μηνύματος</button>
-          <div id="formStatus" class="form-status" role="status"></div>
+
+          <!-- Anti-spam honeypot -->
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- Οπτικό CAPTCHA προστασίας -->
+          <div class="captcha-box" data-captcha-widget>
+            <div class="captcha-head">
+              <span class="captcha-title">🛡️ Επιβεβαίωση ασφαλείας (CAPTCHA) *</span>
+              <span class="captcha-badge">Anti-Spam</span>
+            </div>
+            <div class="captcha-row">
+              <canvas class="captcha-canvas" width="156" height="48" role="img" aria-label="Πράξη επιβεβαίωσης CAPTCHA"></canvas>
+              <button type="button" class="captcha-refresh" title="Ανανέωση κωδικού CAPTCHA" aria-label="Ανανέωση πράξης CAPTCHA">↻</button>
+              <input type="text" inputmode="numeric" pattern="[0-9]*" class="captcha-input" id="c_captcha" name="captcha_answer" placeholder="Απάντηση" autocomplete="off" required>
+            </div>
+            <p class="captcha-hint">Λύστε την απλή πράξη για να επιβεβαιώσετε ότι δεν είστε ρομπότ.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Αποστολή μηνύματος</button>
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
         </div>
       </form>
     </div>
   </section>
 </main>
 
-<div data-include="partials/footer.html"></div>
-<script src="js/include.js"></script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="brand" style="margin-bottom:14px;">
+        <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="46" height="46" style="width:46px; height:46px;">
+        <span class="brand-name" style="color:var(--white); font-size:1.15rem;">Ο Κύβος της Γνώσης</span>
+      </a>
+      <p>ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας — ένας ζεστός, ασφαλής χώρος για τα μικρά σας, από τα πρώτα βρεφικά χρόνια έως τα σχολικά.</p>
+    </div>
+    <div>
+      <h4>Πλοήγηση</h4>
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="booking.html">Κλείσε Ραντεβού</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Ωράριο</h4>
+      <ul>
+        <li>Δευτέρα – Παρασκευή: 13:00–20:00</li>
+        <li>Σάββατο: 9:00–13:00</li>
+        <li>Καλοκαίρι &amp; διακοπές: πρωινά τμήματα</li>
+        <li>Υπεύθυνη: Μουρατίδου Μαρία</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Επικοινωνία</h4>
+      <ul>
+        <li>📞 <a href="tel:+306981902582">698 190 2582</a></li>
+        <li>✉️ <a href="mailto:kivostisgnosis@gmail.com">kivostisgnosis@gmail.com</a></li>
+        <li>📍 Ερμού 107, Κοπανός, Ημαθία 59035</li>
+        <li>📸 <a href="https://www.instagram.com/o.kivos.tis.gnosis/" target="_blank" rel="noopener">Instagram: @o.kivos.tis.gnosis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+    <span class="footer-credit">
+      Designed &amp; developed by <a href="https://www.linkedin.com/in/ioakpapa" target="_blank" rel="noopener"><strong>Ioakeim Papadopoulos</strong></a>
+      <span class="footer-credit-detail">💻 Full-Stack Digital Marketer · MSc Digital Marketing <small>(DUTH)</small> · BSc Business Administration <small>(IHU)</small></span>
+    </span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/306981902582?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82!%20%CE%98%CE%B1%20%CE%AE%CE%B8%CE%B5%CE%BB%CE%B1%20%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%BF%CE%BD%20%CE%9A%CF%8D%CE%B2%CE%BF%20%CF%84%CE%B7%CF%82%20%CE%93%CE%BD%CF%8E%CF%83%CE%B7%CF%82." target="_blank" rel="noopener" aria-label="Επικοινωνία μέσω WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Επιστροφή στην κορυφή">↑</button>
+
 <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,9 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/blog.html", "destination": "/news.html", "permanent": true },
+    { "source": "/blog-post.html", "destination": "/news.html", "permanent": true },
+    { "source": "/admin", "destination": "/", "permanent": true },
+    { "source": "/admin/:path*", "destination": "/", "permanent": true }
+  ]
+}

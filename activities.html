@@ -4,63 +4,206 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Δραστηριότητες — Ο Κύβος της Γνώσης</title>
-<meta name="description" content="Δείτε τις δημιουργικές δραστηριότητες του Κύβου της Γνώσης και ελέγξτε αν η ηλικία του παιδιού σας είναι κατάλληλη.">
+<meta name="description" content="Ανακαλύψτε τις δημιουργικές δραστηριότητες, τα εργαστήρια και τα στιγμιότυπα από τον Κύβο της Γνώσης στον Κοπανό Ημαθίας και ελέγξτε την ηλικιακή καταλληλότητα.">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="activities">
-<div data-include="partials/header.html"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" title="Ο Κύβος της Γνώσης — Αρχική">
+      <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="56" height="56">
+      <div class="brand-text">
+        <span class="brand-name">Ο Κύβος της Γνώσης</span>
+        <span class="brand-tagline">ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+      </div>
+    </a>
+    <nav aria-label="Κύρια πλοήγηση">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html" aria-current="page">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li><a href="booking.html" class="nav-btn-highlight">Ραντεβού</a></li>
+      </ul>
+    </nav>
+    <div class="nav-mobile-toggle">
+      <button class="menu-toggle" id="menuToggle" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
 <main>
   <section class="page-hero">
     <div class="container">
       <span class="breadcrumb"><a href="index.html">Αρχική</a> / Δραστηριότητες</span>
       <h1>Δραστηριότητες που κρατούν τη φαντασία ζωντανή</h1>
-      <p>Ένα πλούσιο πρόγραμμα εβδομάδας, φτιαγμένο ώστε κάθε παιδί να βρίσκει κάτι που αγαπά.</p>
+      <p>Ένα πλούσιο, ισορροπημένο εβδομαδιαίο πρόγραμμα, φτιαγμένο ώστε κάθε παιδί να βρίσκει αυτό που αγαπά και να εξελίσσεται παίζοντας.</p>
     </div>
   </section>
 
+  <!-- 8 Core Activities -->
   <section>
-    <div class="container grid-4" id="activitiesGrid">
-      <!-- Γεμίζει αυτόματα από content/activities.json (js/content.js) -->
+    <div class="container">
+      <div class="grid-4">
+        <article class="card card-hover reveal">
+          <div class="icon rose">🎭</div>
+          <h3>Θεατρικό Παιχνίδι</h3>
+          <p>Αυτοσχεδιασμός, έκφραση συναισθημάτων, ρόλοι και ομαδικότητα.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon">🖌️</div>
+          <h3>Εικαστικά &amp; Χειροτεχνία</h3>
+          <p>Ζωγραφική, κολάζ, πηλός και κατασκευές με ασφαλή υλικά.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon mint">🌱</div>
+          <h3>Περιβαλλοντική Αγωγή</h3>
+          <p>Κηπουρική, ανακύκλωση και βιωματικές δράσεις για τη φύση.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon honey">🎉</div>
+          <h3>Θεματικά Πάρτυ</h3>
+          <p>Εποχιακές γιορτές που φέρνουν τα παιδιά πιο κοντά με χαρά.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon">🎬</div>
+          <h3>Παιδικός Κινηματογράφος</h3>
+          <p>Επιλεγμένες προβολές και δημιουργική συζήτηση μετά την ταινία.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon honey">🧩</div>
+          <h3>Θεματικά Project</h3>
+          <p>Μικρές ομαδικές «αποστολές» εξερεύνησης κάθε μήνα.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon mint">🥾</div>
+          <h3>Εκπαιδευτικές Εκδρομές</h3>
+          <p>Επισκέψεις σε βιβλιοθήκες, μουσεία και χώρους μάθησης της περιοχής.</p>
+        </article>
+        <article class="card card-hover reveal">
+          <div class="icon rose">🎪</div>
+          <h3>Ετήσια Φεστιβάλ</h3>
+          <p>Ανοιχτές γιορτές δημιουργίας με όλα τα παιδιά και τις οικογένειες.</p>
+        </article>
+      </div>
     </div>
   </section>
 
+  <!-- Gallery -->
   <section class="section-alt">
     <div class="container">
       <div class="section-head reveal">
-        <h2>Στιγμιότυπα από τον Κύβο της Γνώσης</h2>
+        <span class="pill-badge sky">📸 Στιγμιότυπα</span>
+        <h2>Μια ματιά στον χώρο και τις δράσεις μας</h2>
+        <p>Πατήστε σε οποιαδήποτε εικόνα για να τη δείτε σε πλήρη προβολή.</p>
       </div>
-      <div class="gallery" id="galleryList">
-        <!-- Γεμίζει αυτόματα από content/gallery.json (js/content.js) -->
+
+      <div class="gallery reveal">
+        <button type="button" data-full="images/gallery-arts.jpg" data-alt="Εργαστήρι εικαστικών και χειροτεχνίας">
+          <img src="images/gallery-arts.jpg" alt="Εργαστήρι εικαστικών και χειροτεχνίας" loading="lazy" width="900" height="900">
+          <span class="gallery-caption">Εικαστικά &amp; Ζωγραφική</span>
+        </button>
+        <button type="button" data-full="images/gallery-theater.jpg" data-alt="Γωνιά κουκλοθεάτρου και παραμυθιού">
+          <img src="images/gallery-theater.jpg" alt="Γωνιά κουκλοθεάτρου και παραμυθιού" loading="lazy" width="900" height="900">
+          <span class="gallery-caption">Κουκλοθέατρο &amp; Παραμύθι</span>
+        </button>
+        <button type="button" data-full="images/gallery-blocks.jpg" data-alt="Παιδαγωγικό παιχνίδι με ξύλινους κύβους">
+          <img src="images/gallery-blocks.jpg" alt="Παιδαγωγικό παιχνίδι με ξύλινους κύβους" loading="lazy" width="900" height="900">
+          <span class="gallery-caption">Αισθητηριακό Παιχνίδι</span>
+        </button>
+        <button type="button" data-full="images/gallery-play.jpg" data-alt="Υπαίθριος χώρος παιχνιδιού και κηπουρικής">
+          <img src="images/gallery-play.jpg" alt="Υπαίθριος χώρος παιχνιδιού και κηπουρικής" loading="lazy" width="900" height="900">
+          <span class="gallery-caption">Αυλή &amp; Κηπουρική</span>
+        </button>
       </div>
-      <p style="margin-top:14px; font-size:0.85rem; color:var(--ink-soft);">* Ενδεικτικές φωτογραφίες — ανεβάστε πραγματικές μέσα από τον πίνακα διαχείρισης (/admin → Δραστηριότητες → Στιγμιότυπα).</p>
     </div>
   </section>
 
-  <section>
+  <!-- Age Eligibility Checker -->
+  <section id="age-check">
     <div class="container grid-2-split">
       <div class="reveal">
-        <h2>Είναι το παιδί σας στη σωστή ηλικία;</h2>
-        <p>Δεχόμαστε παιδιά από 5 έως 12 ετών. Ελέγξτε γρήγορα παρακάτω.</p>
+        <span class="pill-badge honey">🎂 Έλεγχος Τμήματος</span>
+        <h2>Σε ποιο τμήμα ταιριάζει το παιδί σας;</h2>
+        <p>Στον <strong>Κύβο της Γνώσης</strong> υποδεχόμαστε βρέφη &amp; νήπια στον Βρεφονηπιακό Σταθμό (0–5 ετών) και μαθητές δημοτικού στο ΚΔΑΠ (5–12 ετών). Δείτε αμέσως το κατάλληλο τμήμα.</p>
       </div>
+
       <form id="ageForm" class="age-checker reveal">
-        <label for="dob"><b>Ημερομηνία γέννησης παιδιού</b></label>
+        <label for="dob">Ημερομηνία γέννησης παιδιού</label>
         <input type="date" id="dob" name="dob" required>
-        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Έλεγχος καταλληλότητας</button>
-        <div id="ageResult" class="age-result"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Έλεγχος τμήματος</button>
+        <div id="ageResult" class="age-result" role="status" aria-live="polite"></div>
       </form>
     </div>
   </section>
 </main>
 
-<div data-include="partials/footer.html"></div>
-<script src="js/include.js"></script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="brand" style="margin-bottom:14px;">
+        <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="46" height="46" style="width:46px; height:46px;">
+        <span class="brand-name" style="color:var(--white); font-size:1.15rem;">Ο Κύβος της Γνώσης</span>
+      </a>
+      <p>ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας — ένας ζεστός, ασφαλής χώρος για τα μικρά σας, από τα πρώτα βρεφικά χρόνια έως τα σχολικά.</p>
+    </div>
+    <div>
+      <h4>Πλοήγηση</h4>
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="booking.html">Κλείσε Ραντεβού</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Ωράριο</h4>
+      <ul>
+        <li>Δευτέρα – Παρασκευή: 13:00–20:00</li>
+        <li>Σάββατο: 9:00–13:00</li>
+        <li>Καλοκαίρι &amp; διακοπές: πρωινά τμήματα</li>
+        <li>Υπεύθυνη: Μουρατίδου Μαρία</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Επικοινωνία</h4>
+      <ul>
+        <li>📞 <a href="tel:+306981902582">698 190 2582</a></li>
+        <li>✉️ <a href="mailto:kivostisgnosis@gmail.com">kivostisgnosis@gmail.com</a></li>
+        <li>📍 Ερμού 107, Κοπανός, Ημαθία 59035</li>
+        <li>📸 <a href="https://www.instagram.com/o.kivos.tis.gnosis/" target="_blank" rel="noopener">Instagram: @o.kivos.tis.gnosis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+    <span class="footer-credit">
+      Designed &amp; developed by <a href="https://www.linkedin.com/in/ioakpapa" target="_blank" rel="noopener"><strong>Ioakeim Papadopoulos</strong></a>
+      <span class="footer-credit-detail">💻 Full-Stack Digital Marketer · MSc Digital Marketing <small>(DUTH)</small> · BSc Business Administration <small>(IHU)</small></span>
+    </span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/306981902582?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82!%20%CE%98%CE%B1%20%CE%AE%CE%B8%CE%B5%CE%BB%CE%B1%20%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%BF%CE%BD%20%CE%9A%CF%8D%CE%B2%CE%BF%20%CF%84%CE%B7%CF%82%20%CE%93%CE%BD%CF%8E%CF%83%CE%B7%CF%82." target="_blank" rel="noopener" aria-label="Επικοινωνία μέσω WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Επιστροφή στην κορυφή">↑</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Προβολή εικόνας">
+  <button class="lightbox-close" type="button" aria-label="Κλείσιμο">×</button>
+  <img src="" alt="">
+  <span class="lightbox-title"></span>
+</div>
+
 <script src="js/main.js"></script>
-<script src="js/content.js"></script>
-<script src="js/age-checker.js"></script>
 </body>
 </html>

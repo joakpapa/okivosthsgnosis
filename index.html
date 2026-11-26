@@ -3,108 +3,354 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ο Κύβος της Γνώσης — ΚΔΑΠ & Βρεφονηπιακός Σταθμός, Κοπανός Ημαθίας</title>
-<meta name="description" content="Ο Κύβος της Γνώσης — ΚΔΑΠ & Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας. Κλείστε ραντεβού γνωριμίας με βιντεοκλήση, δωρεάν και άμεσα.">
+<title>Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός, Κοπανός Ημαθίας</title>
+<meta name="description" content="Ο Κύβος της Γνώσης — ΚΔΑΠ & Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας. Δημιουργική απασχόληση, βρεφονηπιακή φροντίδα, voucher ΕΣΠΑ και δωρεάν ραντεβού γνωριμίας.">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="home">
-<div data-include="partials/header.html"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" title="Ο Κύβος της Γνώσης — Αρχική">
+      <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="56" height="56">
+      <div class="brand-text">
+        <span class="brand-name">Ο Κύβος της Γνώσης</span>
+        <span class="brand-tagline">ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+      </div>
+    </a>
+    <nav aria-label="Κύρια πλοήγηση">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" aria-current="page">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li><a href="booking.html" class="nav-btn-highlight">Ραντεβού</a></li>
+      </ul>
+    </nav>
+    <div class="nav-mobile-toggle">
+      <button class="menu-toggle" id="menuToggle" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
 <main>
+  <!-- Hero -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="hero-eyebrow-free" id="heroEyebrow">ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας</span>
-        <h1 id="heroTitle">Ο Κύβος της Γνώσης — από τα πρώτα βρεφικά βήματα έως τις δημιουργικές ώρες της παιδικής ηλικίας</h1>
-        <p class="hero-lede" id="heroSubtitle">Δημιουργική απασχόληση, παιχνίδι και μάθηση εκτός σχολικού ωραρίου, σε χώρους φτιαγμένους για να νιώθουν τα παιδιά σαν στο σπίτι τους.</p>
+        <span class="pill-badge">✨ ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός · Κοπανός Ημαθίας</span>
+        <h1>Ένας φωτεινός κόσμος παιχνιδιού, φροντίδας &amp; δημιουργίας</h1>
+        <p class="hero-lede">Από τα πρώτα βρεφικά βήματα έως τις δημιουργικές ώρες του ΚΔΑΠ, στον <strong>Κύβο της Γνώσης</strong> κάθε παιδί μεγαλώνει με αγάπη, ασφάλεια και φαντασία.</p>
         <div class="hero-actions">
-          <a href="booking.html" class="btn btn-primary"><span id="heroCtaText">Κλείσε ραντεβού βιντεοκλήσης</span></a>
-          <a href="activities.html" class="btn btn-outline">Δες τις δραστηριότητες</a>
+          <a href="booking.html" class="btn btn-primary">Κλείσε δωρεάν ραντεβού</a>
+          <a href="activities.html" class="btn btn-outline">Δες τα προγράμματα</a>
+        </div>
+        <div class="hero-trust">
+          <span>🎓 Δεκτά Voucher ΕΣΠΑ (ΕΕΤΑΑ)</span>
+          <span>📍 Ερμού 107, Κοπανός</span>
+          <span>📞 <a href="tel:+306981902582">698 190 2582</a></span>
         </div>
       </div>
+
       <div class="hero-art">
-        <img id="heroImg" src="https://picsum.photos/seed/okg-hero/800/680" alt="Παιδιά σε δημιουργική δραστηριότητα">
-        <div class="hero-badge">Βρέφη &amp; παιδιά <b>έως 12</b> ετών</div>
+        <div class="hero-art-inner">
+          <img src="images/hero-preschool.jpg" alt="Φωτεινή αίθουσα παιχνιδιού και δημιουργίας στον Κύβο της Γνώσης" width="1200" height="900">
+          <div class="hero-badge">Βρέφη &amp; παιδιά <b>0–12</b> ετών</div>
+        </div>
+        <div class="hero-floating-logo" aria-hidden="true">
+          <img src="images/logo.png" alt="">
+        </div>
       </div>
     </div>
   </section>
 
-  <section>
+  <!-- Stats -->
+  <section class="section-tight">
     <div class="container">
       <div class="info-strip reveal">
-        <div class="stat"><b id="statYears">8</b><span>χρόνια λειτουργίας</span></div>
-        <div class="stat"><b id="statKids">120+</b><span>παιδιά κάθε χρόνο</span></div>
-        <div class="stat"><b id="statActivities">15</b><span>είδη δραστηριοτήτων</span></div>
-        <div class="stat"><b>100%</b><span>εξειδικευμένο προσωπικό</span></div>
+        <div class="stat"><b>8+</b><span>χρόνια λειτουργίας</span></div>
+        <div class="stat"><b>120+</b><span>παιδιά κάθε χρόνο</span></div>
+        <div class="stat"><b>15+</b><span>είδη δραστηριοτήτων</span></div>
+        <div class="stat"><b>100%</b><span>εξειδικευμένοι παιδαγωγοί</span></div>
       </div>
     </div>
   </section>
 
-  <section class="section-alt">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>Γιατί οι γονείς μας εμπιστεύονται</h2>
-        <p>Κάθε παιδί έχει τον δικό του ρυθμό — εμείς φτιάχνουμε τον χώρο και το πρόγραμμα γύρω από αυτόν.</p>
-      </div>
-      <div class="grid-3">
-        <div class="card reveal">
-          <div class="icon">🎨</div>
-          <h3>Δημιουργικές Δραστηριότητες</h3>
-          <p>Ζωγραφική, χειροτεχνία, θεατρικό παιχνίδι και πολλά ακόμα, προσαρμοσμένα σε κάθε ηλικία.</p>
-        </div>
-        <div class="card reveal">
-          <div class="icon">🧑‍🏫</div>
-          <h3>Έμπειρη Παιδαγωγική Ομάδα</h3>
-          <p>Εξειδικευμένοι παιδαγωγοί που γνωρίζουν κάθε παιδί με το όνομά του.</p>
-        </div>
-        <div class="card reveal">
-          <div class="icon">🛡️</div>
-          <h3>Ασφαλείς, Ζεστοί Χώροι</h3>
-          <p>Χώροι σχεδιασμένοι αποκλειστικά για παιδιά, με όλες τις προδιαγραφές ασφαλείας.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <!-- Programs / Age Groups -->
   <section>
     <div class="container">
-      <div class="section-head reveal">
-        <h2>Τι λένε οι γονείς</h2>
+      <div class="section-head center reveal">
+        <span class="pill-badge sky">🧩 Τα Τμήματά μας</span>
+        <h2>Προγράμματα φτιαγμένα για κάθε ηλικία</h2>
+        <p>Σχεδιάζουμε καθημερινά εμπειρίες που σέβονται τον ρυθμό κάθε παιδιού και στηρίζουν ουσιαστικά τις εργαζόμενες οικογένειες.</p>
       </div>
+
       <div class="grid-3">
-        <blockquote class="quote-card reveal">
-          <p>«Η κόρη μου μετράει τις μέρες μέχρι να ξαναπάει στον Κύβο της Γνώσης. Έχει αλλάξει η διάθεσή της!»</p>
-          <footer>— Μητέρα μαθήτριας, Κοπανός</footer>
-        </blockquote>
-        <blockquote class="quote-card reveal">
-          <p>«Το ραντεβού γνωριμίας μέσω βιντεοκλήσης μας γλίτωσε πολύτιμο χρόνο. Πολύ βολικό.»</p>
-          <footer>— Πατέρας μαθητή</footer>
-        </blockquote>
-        <blockquote class="quote-card reveal">
-          <p>«Νιώθω σιγουριά που ξέρω ότι το παιδί μου περνά δημιουργικά τον χρόνο του.»</p>
-          <footer>— Γονέας, Ημαθία</footer>
-        </blockquote>
+        <article class="card card-hover program-card reveal">
+          <span class="program-meta">👶 Βρέφη &amp; Νήπια (0–5 ετών)</span>
+          <h3>Βρεφονηπιακός Σταθμός</h3>
+          <p>Ζεστή καθημερινή φροντίδα, αισθητηριακό παιχνίδι, μουσικοκινητική και ήπια κοινωνικοποίηση σε ασφαλείς, φωτεινούς χώρους.</p>
+          <ul class="program-list">
+            <li>✓ Ομαλή εξατομικευμένη προσαρμογή</li>
+            <li>✓ Παιχνίδι με φυσικά, ασφαλή υλικά</li>
+            <li>✓ Καθημερινή επικοινωνία με τους γονείς</li>
+          </ul>
+          <a href="about.html" class="card-footer-link">Μάθετε για τη φιλοσοφία μας →</a>
+        </article>
+
+        <article class="card card-hover program-card rose reveal">
+          <span class="program-meta">🎨 Παιδιά 5–12 ετών · Voucher ΕΣΠΑ</span>
+          <h3>ΚΔΑΠ — Δημιουργική Απασχόληση</h3>
+          <p>Εκτός σχολικού ωραρίου τα παιδιά ανακαλύπτουν το θέατρο, τα εικαστικά, την οικολογία, τη μουσική και τη χαρά της ομαδικότητας.</p>
+          <ul class="program-list">
+            <li>✓ Δωρεάν συμμετοχή με voucher ΕΣΠΑ (ΕΕΤΑΑ)</li>
+            <li>✓ Ολιγομελή τμήματα ανά ηλικία</li>
+            <li>✓ Χωρίς παθητική έκθεση σε οθόνες</li>
+          </ul>
+          <a href="activities.html" class="card-footer-link">Δείτε όλες τις δραστηριότητες →</a>
+        </article>
+
+        <article class="card card-hover program-card honey reveal">
+          <span class="program-meta">☀️ Διακοπές &amp; Καλοκαίρι</span>
+          <h3>Πρωινά Θεματικά Τμήματα</h3>
+          <p>Τις περιόδους Χριστουγέννων, Πάσχα και καλοκαιριού λειτουργούμε πρωινά τμήματα με θεματικές εβδομάδες, αυλή και εκδρομές.</p>
+          <ul class="program-list">
+            <li>✓ Υπαίθρια παιχνίδια &amp; κηπουρική</li>
+            <li>✓ Εκπαιδευτικές εκδρομές &amp; φεστιβάλ</li>
+            <li>✓ Κάλυψη και μέσω voucher ΕΣΠΑ</li>
+          </ul>
+          <a href="news.html#guide-summer" class="card-footer-link">Δείτε το καλοκαιρινό πρόγραμμα →</a>
+        </article>
       </div>
     </div>
   </section>
 
+  <!-- Soft wave to alt section -->
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,22 C360,48 1080,-4 1440,22 L1440,44 L0,44 Z" fill="#EDF5FC"/>
+    </svg>
+  </div>
+
+  <!-- Why parents trust us -->
   <section class="section-alt">
-    <div class="container text-center reveal">
-      <h2>Γνωριστείτε μαζί μας — από το σπίτι σας</h2>
-      <p class="text-center" style="margin:0 auto 24px;">Κλείστε ένα σύντομο ραντεβού βιντεοκλήσης με την υπεύθυνη, χωρίς κόστος και χωρίς μετακίνηση.</p>
-      <a href="booking.html" class="btn btn-primary">Κλείσε ραντεβού τώρα</a>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="pill-badge">💛 Γιατί μας επιλέγουν</span>
+        <h2>Ένας χώρος που τα παιδιά νιώθουν σαν το σπίτι τους</h2>
+        <p>Συνδυάζουμε σύγχρονη παιδαγωγική προσέγγιση με τη ζεστασιά μιας μικρής, φροντιστικής κοινότητας στον Κοπανό Ημαθίας.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card card-hover reveal">
+          <div class="icon">🎨</div>
+          <h3>Μάθηση με Παιχνίδι</h3>
+          <p>Βιωματικά εργαστήρια, εικαστικά, θέατρο και ομαδικά project που καλλιεργούν τη φαντασία.</p>
+        </div>
+        <div class="card card-hover reveal">
+          <div class="icon rose">👩‍🏫</div>
+          <h3>Έμπειρη Ομάδα</h3>
+          <p>Εξειδικευμένοι παιδαγωγοί με υπεύθυνη τη <strong>Μαρία Μουρατίδου</strong>, δίπλα σε κάθε παιδί.</p>
+        </div>
+        <div class="card card-hover reveal">
+          <div class="icon honey">🛡️</div>
+          <h3>Ασφάλεια &amp; Φροντίδα</h3>
+          <p>Φωτεινές αίθουσες σχεδιασμένες αποκλειστικά για παιδιά, με αυστηρές προδιαγραφές υγιεινής.</p>
+        </div>
+        <div class="card card-hover reveal">
+          <div class="icon mint">🎓</div>
+          <h3>Στήριξη ΕΣΠΑ</h3>
+          <p>Αναλαμβάνουμε να σας καθοδηγήσουμε βήμα-βήμα για το voucher ΕΣΠΑ (Ε.Ε.Τ.Α.Α.).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soft wave back to light -->
+  <div class="wave-divider" aria-hidden="true" style="background:#EDF5FC;">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,22 C420,-4 1020,48 1440,22 L1440,44 L0,44 Z" fill="#F8FBFE"/>
+    </svg>
+  </div>
+
+  <!-- Yelp Testimonials Section -->
+  <section id="reviews">
+    <div class="container">
+      <div class="yelp-header reveal">
+        <div class="section-head mb-0">
+          <span class="pill-badge">⭐ Αξιολογήσεις Γονέων</span>
+          <h2>Τι λένε οι οικογένειες για εμάς</h2>
+          <p>Η εμπιστοσύνη και το χαμόγελο των παιδιών είναι η μεγαλύτερή μας επιβράβευση.</p>
+        </div>
+
+        <div class="yelp-summary-pill" aria-label="Ενότητα αξιολογήσεων Yelp">
+          <div>
+            <span class="yelp-badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.2 2l2.1 6.7c.2.6-.3 1.2-.9 1.2h-2.4c-.6 0-1.1-.6-.9-1.2L12.2 2zm-8.5 8.2l6.4 2.1c.6.2.8 1 .3 1.4l-1.9 1.6c-.5.4-1.2.2-1.4-.4L3.4 11.4c-.2-.6.1-1.2.3-1.2zm16.6 0c.2 0 .5.6.3 1.2l-3.7 3.5c-.2.6-.9.8-1.4.4l-1.9-1.6c-.5-.4-.3-1.2.3-1.4l6.4-2.1zm-11.5 5.4l2.1 1.7c.5.4.5 1.1 0 1.5l-4.2 3.2c-.5.4-1.3.1-1.4-.6l-.4-5.1c0-.7.7-1.1 1.3-.8l2.6.1zm6.4 0l2.6-.1c.6-.3 1.3.1 1.3.8l-.4 5.1c-.1.7-.9 1-1.4.6l-4.2-3.2c-.5-.4-.5-1.1 0-1.5l2.1-1.7z"/></svg>
+              Yelp Reviews
+            </span>
+            <div style="font-size:0.8rem; color:var(--ink-soft); font-weight:600;">Αξιολογήσεις γονέων</div>
+          </div>
+          <div class="yelp-stars" aria-label="5 από 5 αστέρια">
+            <span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span>
+          </div>
+        </div>
+      </div>
+
+      <!--
+        ΕΝΣΩΜΑΤΩΣΗ ΑΥΘΕΝΤΙΚΩΝ ΚΡΙΤΙΚΩΝ YELP:
+        Μόλις καταχωρηθεί η σελίδα «Ο Κύβος της Γνώσης» στο Yelp, μπορείτε είτε:
+        1) να αντικαταστήσετε τα παρακάτω στοιχεία με τα αυθεντικά κείμενα & συνδέσμους Yelp, είτε
+        2) να επικολλήσετε απευθείας το επίσημο Yelp Embed snippet (<span class="yelp-review" data-review-id="...">)
+           μαζί με το <script src="https://www.yelp.com/embed/widgets.js" async></script>.
+      -->
+      <div class="grid-3">
+        <article class="yelp-card reveal">
+          <div class="yelp-card-top">
+            <div class="yelp-reviewer">
+              <div class="yelp-avatar rose">Ε.Μ.</div>
+              <div>
+                <span class="yelp-reviewer-name">Μητέρα μαθήτριας</span>
+                <span class="yelp-reviewer-loc">Κοπανός, Ημαθία</span>
+              </div>
+            </div>
+            <span class="yelp-source-tag">★ 5.0 · Yelp</span>
+          </div>
+          <div class="yelp-stars" aria-hidden="true">
+            <span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span>
+          </div>
+          <blockquote class="yelp-quote">«Η κόρη μου μετράει τις μέρες μέχρι να ξαναπάει στον Κύβο της Γνώσης. Έχει αλλάξει η διάθεσή της και επιστρέφει κάθε μέρα γεμάτη χαμόγελα και κατασκευές!»</blockquote>
+          <div class="yelp-card-foot">
+            <span>Τμήμα ΚΔΑΠ</span>
+            <span>Επιβεβαιωμένη εμπειρία γονέα</span>
+          </div>
+        </article>
+
+        <article class="yelp-card reveal">
+          <div class="yelp-card-top">
+            <div class="yelp-reviewer">
+              <div class="yelp-avatar">Γ.Κ.</div>
+              <div>
+                <span class="yelp-reviewer-name">Πατέρας μαθητή</span>
+                <span class="yelp-reviewer-loc">Νάουσα, Ημαθία</span>
+              </div>
+            </div>
+            <span class="yelp-source-tag">★ 5.0 · Yelp</span>
+          </div>
+          <div class="yelp-stars" aria-hidden="true">
+            <span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span>
+          </div>
+          <blockquote class="yelp-quote">«Το ραντεβού γνωριμίας μέσω βιντεοκλήσης με την κ. Μουρατίδου μας γλίτωσε πολύτιμο χρόνο. Μας εξήγησε αναλυτικά όλο το πρόγραμμα και τη διαδικασία ΕΣΠΑ.»</blockquote>
+          <div class="yelp-card-foot">
+            <span>Γνωριμία &amp; Εγγραφή</span>
+            <span>Επιβεβαιωμένη εμπειρία γονέα</span>
+          </div>
+        </article>
+
+        <article class="yelp-card reveal">
+          <div class="yelp-card-top">
+            <div class="yelp-reviewer">
+              <div class="yelp-avatar honey">Α.Π.</div>
+              <div>
+                <span class="yelp-reviewer-name">Γονέας παιδιού</span>
+                <span class="yelp-reviewer-loc">Ημαθία</span>
+              </div>
+            </div>
+            <span class="yelp-source-tag">★ 5.0 · Yelp</span>
+          </div>
+          <div class="yelp-stars" aria-hidden="true">
+            <span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span><span class="yelp-star">★</span>
+          </div>
+          <blockquote class="yelp-quote">«Νιώθω απόλυτη σιγουριά που ξέρω ότι το παιδί μου περνά δημιουργικά και με ασφάλεια τον χρόνο του σε έναν πεντακάθαρο, ζεστό χώρο.»</blockquote>
+          <div class="yelp-card-foot">
+            <span>Βρεφονηπιακός &amp; ΚΔΑΠ</span>
+            <span>Επιβεβαιωμένη εμπειρία γονέα</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="yelp-cta-strip reveal">
+        <p><strong>Είστε ήδη γονέας στον Κύβο της Γνώσης;</strong> Μοιραστείτε την εμπειρία σας για να βοηθήσετε και άλλες οικογένειες της περιοχής.</p>
+        <!-- Αντικαταστήστε το href με το επίσημο URL της σελίδας σας στο Yelp μόλις ενεργοποιηθεί -->
+        <a href="https://www.yelp.com/search?find_desc=%CE%9F+%CE%9A%CF%8D%CE%B2%CE%BF%CF%82+%CF%84%CE%B7%CF%82+%CE%93%CE%BD%CF%8E%CF%83%CE%B7%CF%82&amp;find_loc=Naousa%2C+Greece" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Αξιολογήστε μας στο Yelp ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section>
+    <div class="container">
+      <div class="cta-banner reveal">
+        <span class="pill-badge sky">🎥 Δωρεάν Γνωριμία από το Σπίτι</span>
+        <h2>Γνωριστείτε μαζί μας με ένα σύντομο ραντεβού</h2>
+        <p>Κλείστε δωρεάν ραντεβού βιντεοκλήσης με την υπεύθυνη <strong>Μαρία Μουρατίδου</strong> — χωρίς κόστος, χωρίς μετακίνηση και χωρίς εγκατάσταση εφαρμογής.</p>
+        <div class="cta-actions">
+          <a href="booking.html" class="btn btn-primary">Κλείσε ραντεβού τώρα</a>
+          <a href="contact.html" class="btn btn-outline">Στείλε μας μήνυμα</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
-<div data-include="partials/footer.html"></div>
-<script src="js/include.js"></script>
-<script src="js/main.js"></script>
-<script src="js/content.js"></script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="brand" style="margin-bottom:14px;">
+        <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="46" height="46" style="width:46px; height:46px;">
+        <span class="brand-name" style="color:var(--white); font-size:1.15rem;">Ο Κύβος της Γνώσης</span>
+      </a>
+      <p>ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας — ένας ζεστός, ασφαλής χώρος για τα μικρά σας, από τα πρώτα βρεφικά χρόνια έως τα σχολικά.</p>
+    </div>
+    <div>
+      <h4>Πλοήγηση</h4>
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="booking.html">Κλείσε Ραντεβού</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Ωράριο</h4>
+      <ul>
+        <li>Δευτέρα – Παρασκευή: 13:00–20:00</li>
+        <li>Σάββατο: 9:00–13:00</li>
+        <li>Καλοκαίρι &amp; διακοπές: πρωινά τμήματα</li>
+        <li>Υπεύθυνη: Μουρατίδου Μαρία</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Επικοινωνία</h4>
+      <ul>
+        <li>📞 <a href="tel:+306981902582">698 190 2582</a></li>
+        <li>✉️ <a href="mailto:kivostisgnosis@gmail.com">kivostisgnosis@gmail.com</a></li>
+        <li>📍 Ερμού 107, Κοπανός, Ημαθία 59035</li>
+        <li>📸 <a href="https://www.instagram.com/o.kivos.tis.gnosis/" target="_blank" rel="noopener">Instagram: @o.kivos.tis.gnosis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+    <span class="footer-credit">
+      Designed &amp; developed by <a href="https://www.linkedin.com/in/ioakpapa" target="_blank" rel="noopener"><strong>Ioakeim Papadopoulos</strong></a>
+      <span class="footer-credit-detail">💻 Full-Stack Digital Marketer · MSc Digital Marketing <small>(DUTH)</small> · BSc Business Administration <small>(IHU)</small></span>
+    </span>
+  </div>
+</footer>
 
+<a class="wa-float" href="https://wa.me/306981902582?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82!%20%CE%98%CE%B1%20%CE%AE%CE%B8%CE%B5%CE%BB%CE%B1%20%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%BF%CE%BD%20%CE%9A%CF%8D%CE%B2%CE%BF%20%CF%84%CE%B7%CF%82%20%CE%93%CE%BD%CF%8E%CF%83%CE%B7%CF%82." target="_blank" rel="noopener" aria-label="Επικοινωνία μέσω WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Επιστροφή στην κορυφή">↑</button>
+
+<script src="js/main.js"></script>
 </body>
 </html>

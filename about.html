@@ -4,67 +4,196 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ποιοι Είμαστε — Ο Κύβος της Γνώσης</title>
-<meta name="description" content="Γνωρίστε τον Κύβο της Γνώσης, το ΚΔΑΠ & Βρεφονηπιακό Σταθμό μας στον Κοπανό Ημαθίας: φιλοσοφία, η υπεύθυνη και το πρόγραμμα ΕΣΠΑ για δικαιούχες μητέρες.">
+<meta name="description" content="Γνωρίστε τον Κύβο της Γνώσης στον Κοπανό Ημαθίας: παιδαγωγική φιλοσοφία, η υπεύθυνη Μουρατίδου Μαρία, πρόγραμμα ΕΣΠΑ (ΕΕΤΑΑ) και συχνές ερωτήσεις.">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="about">
-<div data-include="partials/header.html"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" title="Ο Κύβος της Γνώσης — Αρχική">
+      <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="56" height="56">
+      <div class="brand-text">
+        <span class="brand-name">Ο Κύβος της Γνώσης</span>
+        <span class="brand-tagline">ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+      </div>
+    </a>
+    <nav aria-label="Κύρια πλοήγηση">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html" aria-current="page">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li><a href="booking.html" class="nav-btn-highlight">Ραντεβού</a></li>
+      </ul>
+    </nav>
+    <div class="nav-mobile-toggle">
+      <button class="menu-toggle" id="menuToggle" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
 <main>
   <section class="page-hero">
     <div class="container">
       <span class="breadcrumb"><a href="index.html">Αρχική</a> / Ποιοι Είμαστε</span>
-      <h1>Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</h1>
-      <p>Συνδυάζουμε βρεφονηπιακή φροντίδα και Κέντρο Δημιουργικής Απασχόλησης Παιδιών (ΚΔΑΠ) στον ίδιο στοργικό χώρο στον Κοπανό Ημαθίας — από τα πρώτα βρεφικά βήματα έως τη δημιουργική απασχόληση εκτός σχολικού ωραρίου, βοηθώντας παράλληλα και τους γονείς που εργάζονται.</p>
+      <h1>Ένας στοργικός χώρος φτιαγμένος για παιδιά</h1>
+      <p>Συνδυάζουμε βρεφονηπιακή φροντίδα και Κέντρο Δημιουργικής Απασχόλησης Παιδιών (ΚΔΑΠ) στον Κοπανό Ημαθίας — στηρίζοντας κάθε παιδί και κάθε εργαζόμενη οικογένεια.</p>
     </div>
   </section>
 
+  <!-- Philosophy -->
   <section>
     <div class="container grid-2-split">
       <div class="reveal">
-        <h2>Η φιλοσοφία μας</h2>
-        <p>Πιστεύουμε ότι κάθε παιδί χρειάζεται έναν χώρο όπου νιώθει ασφάλεια για να εκφραστεί. Στον Κύβο της Γνώσης, οι δραστηριότητες δεν είναι απλώς «απασχόληση» — είναι ευκαιρίες για αυτοπεποίθηση, φιλία και δημιουργικότητα.</p>
-        <p>Η ομάδα μας αποτελείται από εξειδικευμένους παιδαγωγούς που σχεδιάζουν κάθε πρόγραμμα με βάση την ηλικία και τα ενδιαφέροντα των παιδιών.</p>
+        <span class="pill-badge sky">🧸 Η Φιλοσοφία μας</span>
+        <h2>Μάθηση μέσα από το παιχνίδι και την ασφάλεια</h2>
+        <p>Πιστεύουμε ότι κάθε παιδί χρειάζεται έναν χώρο όπου νιώθει ασφάλεια για να εκφραστεί ελεύθερα. Στον <strong>Κύβο της Γνώσης</strong>, οι δραστηριότητες δεν είναι απλώς «φύλαξη» — είναι ευκαιρίες για αυτοπεποίθηση, φιλία και ανακάλυψη.</p>
+        <p>Η ομάδα μας αποτελείται από εξειδικευμένους παιδαγωγούς που σχεδιάζουν κάθε εβδομάδα προγράμματα προσαρμοσμένα στην ηλικία και τα ενδιαφέροντα των παιδιών, ενώ συμμετέχουμε ενεργά σε πολιτιστικές και εκπαιδευτικές δράσεις του Δήμου Νάουσας.</p>
       </div>
-      <img id="aboutImg" class="reveal" src="https://picsum.photos/seed/okg-about/640/520" alt="Παιδαγωγοί με παιδιά σε δραστηριότητα" style="border-radius:var(--radius-l);">
+      <div class="hero-art reveal">
+        <div class="hero-art-inner">
+          <img src="images/about-classroom.jpg" alt="Ζεστή γωνιά ανάγνωσης και αισθητηριακού παιχνιδιού στον Κύβο της Γνώσης" width="1100" height="825">
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- Director & ESPA -->
   <section class="section-alt">
-    <div class="container">
-      <div class="card reveal" style="max-width:760px; margin-bottom:20px;">
-        <div class="icon">👩‍🎓</div>
-        <h3>Η υπεύθυνη</h3>
-        <p><b>Μουρατίδου Μαρία</b> είναι η υπεύθυνη του Κύβου της Γνώσης και το πρόσωπο που θα γνωρίσετε στο ραντεβού βιντεοκλήσης, καθοδηγώντας κάθε οικογένεια από την πρώτη επαφή.</p>
+    <div class="container grid-2">
+      <div class="card card-hover reveal">
+        <div class="icon rose">👩‍🎓</div>
+        <h3>Η Υπεύθυνη του Κέντρου</h3>
+        <p>Η <strong>Μουρατίδου Μαρία</strong> είναι η υπεύθυνη του Κύβου της Γνώσης και το πρόσωπο που θα γνωρίσετε από την πρώτη στιγμή. Καθοδηγεί προσωπικά κάθε οικογένεια — από το πρώτο ραντεβού γνωριμίας έως την καθημερινή προσαρμογή του παιδιού.</p>
+        <div style="margin-top:18px;">
+          <a href="booking.html" class="btn btn-primary btn-sm">Κλείσε ραντεβού με την κ. Μουρατίδου</a>
+        </div>
       </div>
-      <div class="card reveal" style="max-width:760px;">
-        <div class="icon">🎓</div>
-        <h3>ΚΔΑΠ μέσω ΕΣΠΑ</h3>
-        <p>Συνεργαζόμαστε με την Ε.Ε.Τ.Α.Α. και το πρόγραμμα «Εναρμόνιση Οικογενειακής &amp; Επαγγελματικής Ζωής». Δικαιούχες μητέρες μπορούν να λάβουν voucher ΕΣΠΑ και να καλύψουν δωρεάν τα δίδακτρα.</p>
-        <a href="contact.html" class="btn btn-outline">Ρωτήστε μας για το voucher</a>
+
+      <div class="card card-hover reveal">
+        <div class="icon honey">🎓</div>
+        <h3>Δωρεάν Συμμετοχή μέσω Voucher ΕΣΠΑ</h3>
+        <p>Συνεργαζόμαστε με την <strong>Ε.Ε.Τ.Α.Α.</strong> και το πρόγραμμα «Εναρμόνιση Οικογενειακής &amp; Επαγγελματικής Ζωής». Οι δικαιούχες μητέρες μπορούν να αξιοποιήσουν το voucher ΕΣΠΑ και να καλύψουν δωρεάν τα δίδακτρα — σας βοηθάμε σε κάθε βήμα της αίτησης.</p>
+        <div style="margin-top:18px;">
+          <a href="contact.html" class="btn btn-outline btn-sm">Ρωτήστε μας για το voucher ΕΣΠΑ</a>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- FAQ -->
   <section>
     <div class="container">
       <div class="section-head reveal">
-        <h2>Συχνές ερωτήσεις</h2>
+        <span class="pill-badge">❓ Συχνές Ερωτήσεις</span>
+        <h2>Όσα ρωτούν συχνότερα οι γονείς</h2>
       </div>
-      <div id="faqList" style="max-width:760px;">
-        <!-- Γεμίζει αυτόματα από content/faq.json (js/content.js) -->
+
+      <div class="faq-list reveal">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Ποιες ηλικίες δέχεστε στον Κύβο της Γνώσης;</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Φιλοξενούμε βρέφη και νήπια στον Βρεφονηπιακό Σταθμό μας, καθώς και παιδιά δημοτικού από 5 έως 12 ετών στα τμήματα του ΚΔΑΠ. Μπορείτε να κάνετε γρήγορο έλεγχο στη σελίδα <a href="activities.html#age-check" style="color:var(--sky-dark); text-decoration:underline;">Δραστηριότητες</a>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Πώς λειτουργεί το δωρεάν ραντεβού βιντεοκλήσης;</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Διαλέγετε ημέρα και ώρα στη σελίδα <a href="booking.html" style="color:var(--sky-dark); text-decoration:underline;">Ραντεβού</a>, δημιουργείται αυτόματα ένα δωρεάν link Jitsi Meet που ανοίγει κατευθείαν στον browser σας (χωρίς εφαρμογή) και μιλάτε απευθείας με την κ. Μουρατίδου.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Πώς μπορώ να εγγράψω το παιδί μου με voucher ΕΣΠΑ;</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Αν είστε δικαιούχος του προγράμματος Ε.Ε.Τ.Α.Α., τα δίδακτρα καλύπτονται πλήρως. Επικοινωνήστε μαζί μας στο 698 190 2582 ή μέσω της φόρμας επικοινωνίας για να σας καθοδηγήσουμε δωρεάν στα δικαιολογητικά και τις προθεσμίες.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Λειτουργείτε το καλοκαίρι και στις σχολικές διακοπές;</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Ναι! Τις περιόδους Χριστουγέννων, Πάσχα και καλοκαιριού λειτουργούμε με πρωινά τμήματα (Δευτέρα–Παρασκευή) με θεματικές εβδομάδες, υπαίθριες δράσεις και εκδρομές, σύμφωνα με τον εσωτερικό μας κανονισμό.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<div data-include="partials/footer.html"></div>
-<script src="js/include.js"></script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="brand" style="margin-bottom:14px;">
+        <img src="images/logo.png" alt="Ο Κύβος της Γνώσης" class="brand-logo" width="46" height="46" style="width:46px; height:46px;">
+        <span class="brand-name" style="color:var(--white); font-size:1.15rem;">Ο Κύβος της Γνώσης</span>
+      </a>
+      <p>ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός στον Κοπανό Ημαθίας — ένας ζεστός, ασφαλής χώρος για τα μικρά σας, από τα πρώτα βρεφικά χρόνια έως τα σχολικά.</p>
+    </div>
+    <div>
+      <h4>Πλοήγηση</h4>
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="about.html">Ποιοι Είμαστε</a></li>
+        <li><a href="activities.html">Δραστηριότητες</a></li>
+        <li><a href="news.html">Νέα &amp; Συμβουλές</a></li>
+        <li><a href="booking.html">Κλείσε Ραντεβού</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Ωράριο</h4>
+      <ul>
+        <li>Δευτέρα – Παρασκευή: 13:00–20:00</li>
+        <li>Σάββατο: 9:00–13:00</li>
+        <li>Καλοκαίρι &amp; διακοπές: πρωινά τμήματα</li>
+        <li>Υπεύθυνη: Μουρατίδου Μαρία</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Επικοινωνία</h4>
+      <ul>
+        <li>📞 <a href="tel:+306981902582">698 190 2582</a></li>
+        <li>✉️ <a href="mailto:kivostisgnosis@gmail.com">kivostisgnosis@gmail.com</a></li>
+        <li>📍 Ερμού 107, Κοπανός, Ημαθία 59035</li>
+        <li>📸 <a href="https://www.instagram.com/o.kivos.tis.gnosis/" target="_blank" rel="noopener">Instagram: @o.kivos.tis.gnosis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Ο Κύβος της Γνώσης — ΚΔΑΠ &amp; Βρεφονηπιακός Σταθμός</span>
+    <span class="footer-credit">
+      Designed &amp; developed by <a href="https://www.linkedin.com/in/ioakpapa" target="_blank" rel="noopener"><strong>Ioakeim Papadopoulos</strong></a>
+      <span class="footer-credit-detail">💻 Full-Stack Digital Marketer · MSc Digital Marketing <small>(DUTH)</small> · BSc Business Administration <small>(IHU)</small></span>
+    </span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/306981902582?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82!%20%CE%98%CE%B1%20%CE%AE%CE%B8%CE%B5%CE%BB%CE%B1%20%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%BF%CE%BD%20%CE%9A%CF%8D%CE%B2%CE%BF%20%CF%84%CE%B7%CF%82%20%CE%93%CE%BD%CF%8E%CF%83%CE%B7%CF%82." target="_blank" rel="noopener" aria-label="Επικοινωνία μέσω WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Επιστροφή στην κορυφή">↑</button>
+
 <script src="js/main.js"></script>
-<script src="js/content.js"></script>
 </body>
 </html>
